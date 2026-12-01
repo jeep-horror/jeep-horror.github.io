@@ -20,6 +20,7 @@ Play JEEP HORROR online for free in your browser! Drive the midnight graveyard s
 - **Huggy Playtime - Horror Factory Escape Online**: https://jeep-horror.github.io/game/huggy-playtime
 - **JEEP HORROR - Play Free Online Indie Horror Game** (Featured Game): https://jeep-horror.github.io/
 - **Insomnia: Jeff the Killer - Horror Visual Novel Game Online**: https://jeep-horror.github.io/game/insomnia-jeff-the-killer
+- **It Moved - Blink Survival Horror Game Online**: https://jeep-horror.github.io/game/it-moved
 - **JEEP HORROR - Play Online Free**: https://jeep-horror.github.io/game/jeep-horror
 - **Last Road Out - Zombie Survival Game Online**: https://jeep-horror.github.io/game/last-road-out
 - **Mall Escape: Backrooms Files - Stealth Horror Escape Game Online**: https://jeep-horror.github.io/game/mall-escape-backrooms-files
