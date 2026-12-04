@@ -15,6 +15,7 @@ Play JEEP HORROR online for free in your browser! Drive the midnight graveyard s
 - **Five Nights At Frickbear's 3 - Fan Horror Game Online**: https://jeep-horror.github.io/game/five-nights-at-frickbears-3
 - **FNAF Afton's Nightmare - Fan Horror Game Online**: https://jeep-horror.github.io/game/fnaf-aftons-nightmare
 - **FNAF: Blood & Gear - Fan Horror Night Shift Game Online**: https://jeep-horror.github.io/game/fnaf-blood-gear
+- **FNaF: Daybreak - Fan FNAF Visual Novel Game Online**: https://jeep-horror.github.io/game/fnaf-daybreak
 - **Granny - Scary Horror Escape Game Online**: https://jeep-horror.github.io/game/granny
 - **Granny: Escape Together - Multiplayer Horror Escape Game Online**: https://jeep-horror.github.io/game/granny-escape-together
 - **Granny Horror 3 - Scary Horror Escape Sequel Online**: https://jeep-horror.github.io/game/granny-horror-3
