@@ -7,6 +7,7 @@ Play JEEP HORROR online for free in your browser! Drive the midnight graveyard s
 - About Us: https://jeep-horror.github.io/about-us
 
 ## Games Collection
+- **After Hours - FNaF Fan Visual Novel Sun and Moon Game Online**: https://jeep-horror.github.io/game/after-hours
 - **Bad Parenting - Psychological Horror Game Online**: https://jeep-horror.github.io/game/bad-parenting
 - **Brainrot Escape: Diamond Quest - Cartoon Horror Maze Game Online**: https://jeep-horror.github.io/game/brainrot-escape-diamond-quest
 - **Cornfield - Survival Horror Maze Game Online**: https://jeep-horror.github.io/game/cornfield
