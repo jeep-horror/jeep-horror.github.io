@@ -33,6 +33,7 @@ Play JEEP HORROR online for free in your browser! Drive the midnight graveyard s
 - **Midnight House - Horror Escape Game Online**: https://jeep-horror.github.io/game/midnight-house
 - **Mixology - Horror Cocktail Crafting Game Online**: https://jeep-horror.github.io/game/mixology
 - **Mother-Bird is Here! - Haunted Mansion Escape Game Online**: https://jeep-horror.github.io/game/mother-bird-is-here
+- **Night Shift - Zombie Wave Shooter Game Online**: https://jeep-horror.github.io/game/night-shift
 - **One Last Clown - Scary Clown Horror Game Online**: https://jeep-horror.github.io/game/one-last-clown
 - **Slendrina Must Die: The Forest - Horror Survival Game Online**: https://jeep-horror.github.io/game/slendrina-must-die-the-forest
 - **Suzy Says - Mascot Horror Game Online**: https://jeep-horror.github.io/game/suzy-says
